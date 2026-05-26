@@ -1,0 +1,65 @@
+E-Commerce Sales Analytics Dashboard
+
+PROJECT OVERVIEW
+This project analyzes e-commerce sales data using SQL, Python, and Power BI.
+The objective of this project is to identify sales trends, customer behavior,
+payment analysis, and top-performing product categories.
+
+TOOLS USED
+- MySQL
+- Python
+- Pandas
+- Matplotlib
+- Power BI
+
+DATASET
+The dataset contains:
+- Customers data
+- Orders data
+- Payments data
+- Product data
+- Sellers data
+- Reviews data
+
+SQL ANALYSIS
+Performed SQL queries for:
+- Total Orders
+- Total Revenue
+- Payment Type Analysis
+- Top Product Categories
+- Order Status Analysis
+- Top Customers by City
+
+PYTHON ANALYSIS
+Used Python libraries:
+- Pandas
+- Matplotlib
+
+Performed:
+- Data loading
+- Data cleaning
+- Exploratory Data Analysis (EDA)
+- Sales trend visualization
+
+POWER BI DASHBOARD
+Created an interactive dashboard with:
+- KPI Cards
+- Monthly Sales Trend
+- Payment Type Analysis
+- Top Product Categories
+- Top 10 Cities by Orders
+- Filters and Slicers
+
+KEY INSIGHTS
+- Credit card is the most used payment method.
+- Sao Paulo generated the highest number of orders.
+- Bed/Bath/Table category is the top-selling category.
+- Sales increased significantly during 2017-2018.
+
+PROJECT OUTCOME
+This project demonstrates skills in:
+- SQL
+- Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Insights Generation
